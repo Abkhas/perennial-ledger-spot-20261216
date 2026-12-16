@@ -1,0 +1,26 @@
+// Twenty-four riddles of the season wheel.
+import r0 from './riddle-01.js';
+import r1 from './riddle-02.js';
+import r2 from './riddle-03.js';
+import r3 from './riddle-04.js';
+import r4 from './riddle-05.js';
+import r5 from './riddle-06.js';
+import r6 from './riddle-07.js';
+import r7 from './riddle-08.js';
+import r8 from './riddle-09.js';
+import r9 from './riddle-10.js';
+import r10 from './riddle-11.js';
+import r11 from './riddle-12.js';
+import r12 from './riddle-13.js';
+import r13 from './riddle-14.js';
+import r14 from './riddle-15.js';
+import r15 from './riddle-16.js';
+import r16 from './riddle-17.js';
+import r17 from './riddle-18.js';
+import r18 from './riddle-19.js';
+import r19 from './riddle-20.js';
+import r20 from './riddle-21.js';
+import r21 from './riddle-22.js';
+import r22 from './riddle-23.js';
+import r23 from './riddle-24.js';
+export const RIDDLES = [r0, r1, r2, r3, r4, r5, r6, r7, r8, r9, r10, r11, r12, r13, r14, r15, r16, r17, r18, r19, r20, r21, r22, r23];
